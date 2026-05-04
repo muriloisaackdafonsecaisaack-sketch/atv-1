@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #00b3ff;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+ 
+.container {
+    background-color: #007bff;
+    padding: 25px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+}
+ 
+.opcoes {
+    text-align: left;
+    margin: 15px 0;
+}
+ 
+button {
+    background-color: #af22c5;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ 
+input[type="text"] {
+    margin-top: 10px;
+    width: 100%;
+    padding: 8px;
+    text-align: center;
+}
+ 
+ 

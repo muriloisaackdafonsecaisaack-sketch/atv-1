@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Senhas Seguras</title>
+    <link rel="stylesheet" href="stely.css">
+</head>
+<body>
+ 
+<div class="container">
+    <h1>🔐 Gerador de Senhas Seguras</h1>
+    <p>Campanha CONEXÃO SEGURA 2026</p>
+ 
+    <label>
+        Tamanho da senha:
+        <input type="number" id="tamanho" min="6" max="30" value="12">
+    </label>
+ 
+    <div class="opcoes">
+        <label><input type="checkbox" id="maiusculas" checked> Letras maiúsculas</label>
+        <label><input type="checkbox" id="minusculas" checked> Letras minúsculas</label>
+        <label><input type="checkbox" id="numeros" checked> Números</label>
+        <label><input type="checkbox" id="especiais"> Caracteres especiais</label>
+    </div>
+ 
+    <button onclick="gerarSenha()">Gerar Senha</button>
+ 
+    <input type="text" id="senha" readonly>
+</div>
+ 
+<script src="script.js"></script>
+</body>
+</html>
